@@ -16,6 +16,9 @@
     <!-- Reproducible builds: lock files, deterministic output, source link. -->
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <RestoreLockedMode Condition="'$(CI)' == 'true'">true</RestoreLockedMode>
+    <!-- Renovate restores on Linux to update the lock files; a Windows TFM needs this there.
+         No effect on Windows. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
 
