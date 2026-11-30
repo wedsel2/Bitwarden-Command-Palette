@@ -25,9 +25,9 @@
       },
       "Microsoft.Windows.SDK.BuildTools.MSIX": {
         "type": "Direct",
-        "requested": "[1.7.261102100, )",
-        "resolved": "1.7.261102100",
-        "contentHash": "2iMu69T4eSxcwmI6zMPDt7nAVL2dL+G3XXRIz0cYnwej3qmP8pg/CLyxrvD7T8YSxyQrTJnO8zgafzHXDCijSA=="
+        "requested": "[1.7.261119100, )",
+        "resolved": "1.7.261119100",
+        "contentHash": "WC41+SQVDLfSh7BrMm5bxkHDp7CYAoD+S/Cp8z91/LcHfxnbNCyiUn0lnNAy4I1TnE3n0d09O2mtBmU9Nq9SNg=="
       },
       "Shmuelie.WinRTServer": {
         "type": "Direct",
