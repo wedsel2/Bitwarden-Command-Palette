@@ -15,7 +15,7 @@ permissions:
 env:
   # The action installs its own default Trivy otherwise, which Renovate cannot see.
   # renovate: datasource=github-releases depName=aquasecurity/trivy
-  TRIVY_VERSION: v0.76.2
+  TRIVY_VERSION: v0.77.0
   DOTNET_NOLOGO: "1"
   DOTNET_CLI_TELEMETRY_OPTOUT: "1"
   # renovate: datasource=npm depName=semantic-release
