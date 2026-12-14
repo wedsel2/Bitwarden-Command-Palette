@@ -231,7 +231,7 @@
       "bitwardencommandpalette.core": {
         "type": "Project",
         "dependencies": {
-          "Microsoft.Win32.SystemEvents": "[10.0.15, )"
+          "Microsoft.Win32.SystemEvents": "[10.0.16, )"
         }
       },
       "bw": {
@@ -239,9 +239,9 @@
       },
       "Microsoft.Win32.SystemEvents": {
         "type": "CentralTransitive",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "kisX7LaeY4exvIgeyRfIp+xUmz2JoL+2n7pZv4W6na115P8659zw6vfB7IxD4sk6g9YZHwJ+vMzgS3Y5GMJqkA=="
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "42Q0BGcml/MkSJDXWQAU2uUmnk+60HqjhTEq/arL5luwNP1m8pHowCR4Nzr+LIFYtnvD10yUIJOfmiM27LVXMA=="
       }
     }
   }
