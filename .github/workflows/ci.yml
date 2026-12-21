@@ -21,7 +21,7 @@ env:
   # renovate: datasource=npm depName=semantic-release
   SEMANTIC_RELEASE_VERSION: 26.0.2
   # renovate: datasource=npm depName=@semantic-release/exec
-  SEMANTIC_RELEASE_EXEC_VERSION: 7.1.0
+  SEMANTIC_RELEASE_EXEC_VERSION: 8.0.1
   # semantic-release 26 needs Node >= 26.13; the runner image ships an older Node.
   # renovate: datasource=node-version depName=node
   NODE_VERSION: 26.15.1
